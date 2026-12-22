@@ -1,0 +1,611 @@
+{
+  "format": 1,
+  "updated": "2026-12-21",
+  "packs": [
+    {"id":"start","title":"البداية","titleEn":"First words","cover":"sun"},
+    {"id":"food","title":"سفرة عربية","titleEn":"Arab table","cover":"knafeh"},
+    {"id":"ramadan","title":"رمضان والعيد","titleEn":"Ramadan","cover":"fanous"},
+    {"id":"desert","title":"صحراء وتراث","titleEn":"Desert life","cover":"camel"},
+    {"id":"cities","title":"مدن وبلاد","titleEn":"Places","cover":"pyramids"},
+    {"id":"retro","title":"ذكريات زمان","titleEn":"Throwback","cover":"cassette"},
+    {"id":"double","title":"كلمة بمعنيين","titleEn":"Wordplay","cover":"eye"},
+    {"id":"lebanon","title":"من لبنان","titleEn":"Lebanon","cover":"evergreen-tree"}
+  ],
+  "words": [
+    {
+      "word": "بحر",
+      "pack": "start",
+      "pics": ["beach-with-umbrella", "fish", "sailboat", "water-wave"],
+      "fact": "البحر الميت أخفض نقطة على اليابسة.",
+      "factEn": "Sea. The Dead Sea is the lowest point on land."
+    },
+    {
+      "word": "ثلج",
+      "pack": "start",
+      "pics": ["snowflake", "snowman", "skis", "gloves"],
+      "fact": "عين الصفراء، بوابة الصحراء الجزائرية، عرفت الثلج أكثر من مرة.",
+      "factEn": "Snow. It has even fallen in Aïn Séfra, at the edge of the Sahara."
+    },
+    {
+      "word": "خبز",
+      "pack": "start",
+      "pics": ["bread", "flatbread", "sheaf-of-rice", "baguette-bread"],
+      "fact": "في مصر اسمه عيش.",
+      "factEn": "Bread. In Egypt it is called aish, which also means life."
+    },
+    {
+      "word": "قهوة",
+      "pack": "start",
+      "pics": ["hot-beverage", "dallah", "yawning-face", "alarm-clock"],
+      "fact": "كلمة coffee أصلها قهوة.",
+      "factEn": "Coffee. The English word comes from this one."
+    },
+    {
+      "word": "شمس",
+      "pack": "start",
+      "pics": ["sun", "sunglasses", "sunflower", "lotion-bottle"],
+      "fact": "في العربية الشمس مؤنث والقمر مذكر.",
+      "factEn": "Sun. In Arabic the sun is feminine and the moon masculine."
+    },
+    {
+      "word": "قلب",
+      "pack": "start",
+      "pics": ["red-heart", "stethoscope", "heart-with-arrow", "anatomical-heart"],
+      "fact": "ابن النفيس وصف الدورة الدموية الصغرى في القرن الثالث عشر.",
+      "factEn": "Heart. Ibn al-Nafis described how blood reaches the lungs in the 1200s."
+    },
+    {
+      "word": "مطر",
+      "pack": "start",
+      "pics": ["umbrella-with-rain-drops", "cloud-with-rain", "droplet", "womans-boot"],
+      "fact": "من أسمائه: الغيث والودق والوابل.",
+      "factEn": "Rain. Arabic has many names for it, from drizzle to downpour."
+    },
+    {
+      "word": "عسل",
+      "pack": "start",
+      "pics": ["honeybee", "honey-pot", "bear", "sunflower"],
+      "fact": "عسل السدر اليمني من أشهر أنواع العسل.",
+      "factEn": "Honey. Yemen’s sidr honey is among the most prized."
+    },
+    {
+      "word": "مفتاح",
+      "pack": "start",
+      "pics": ["key", "locked", "door", "automobile"],
+      "fact": "الصبر مفتاح الفرج.",
+      "factEn": "Key. A proverb says patience is the key to relief."
+    },
+    {
+      "word": "مدرسة",
+      "pack": "start",
+      "pics": ["school", "backpack", "pencil", "books"],
+      "fact": "جامعة القرويين في فاس من أقدم جامعات العالم.",
+      "factEn": "School. It comes from the verb “to study”."
+    },
+    {
+      "word": "فلافل",
+      "pack": "food",
+      "pics": ["falafel", "stuffed-flatbread", "chickpeas", "tomato"],
+      "fact": "في مصر اسمها طعمية وتُصنع من الفول.",
+      "factEn": "Falafel. Egyptians call it taameya and use fava beans."
+    },
+    {
+      "word": "تمر",
+      "pack": "food",
+      "pics": ["dates", "palm-tree", "crescent-moon", "camel"],
+      "fact": "أول لقمة على الإفطار في رمضان.",
+      "factEn": "Dates. Often the first bite when breaking the Ramadan fast."
+    },
+    {
+      "word": "شاي",
+      "pack": "food",
+      "pics": ["tea-glass", "teapot", "teacup-without-handle", "herb"],
+      "fact": "في المغرب بالنعناع، وفي العراق بالاستكان.",
+      "factEn": "Tea. With mint in Morocco, in a small istikan glass in Iraq."
+    },
+    {
+      "word": "حمص",
+      "pack": "food",
+      "pics": ["chickpeas", "garlic", "lemon", "flatbread"],
+      "fact": "الحبة والطبق لهما نفس الاسم.",
+      "factEn": "Chickpeas. The bean and the dip share one name."
+    },
+    {
+      "word": "شاورما",
+      "pack": "food",
+      "pics": ["stuffed-flatbread", "fire", "cut-of-meat", "garlic"],
+      "fact": "الاسم من التركية ومعناه الدوران.",
+      "factEn": "Shawarma. The name comes from a Turkish word for turning."
+    },
+    {
+      "word": "زعتر",
+      "pack": "food",
+      "pics": ["herb", "olive", "flatbread", "sunrise"],
+      "fact": "منقوشة الزعتر فطور بلاد الشام.",
+      "factEn": "Zaatar. Thyme mix baked on flatbread, a Levantine breakfast."
+    },
+    {
+      "word": "كشري",
+      "pack": "food",
+      "pics": ["spaghetti", "cooked-rice", "onion", "chickpeas"],
+      "fact": "طبق مصري: رز وعدس ومعكرونة وبصل مقلي.",
+      "factEn": "Koshari. Egypt’s rice, lentils, pasta and fried onions."
+    },
+    {
+      "word": "كبسة",
+      "pack": "food",
+      "pics": ["cooked-rice", "poultry-leg", "hot-pepper", "shallow-pan-of-food"],
+      "fact": "أشهر طبق رز في السعودية.",
+      "factEn": "Kabsa. Saudi Arabia’s best-known rice dish."
+    },
+    {
+      "word": "منسف",
+      "pack": "food",
+      "pics": ["goat", "cooked-rice", "glass-of-milk", "flatbread"],
+      "fact": "طبق الأردن الوطني: لحم مطبوخ بالجميد.",
+      "factEn": "Mansaf. Jordan’s national dish: lamb in dried-yogurt sauce."
+    },
+    {
+      "word": "كنافة",
+      "pack": "food",
+      "pics": ["knafeh", "cheese-wedge", "honey-pot", "fire"],
+      "fact": "النابلسية بالجبن أشهر أنواعها.",
+      "factEn": "Knafeh. The cheese version from Nablus is the most famous."
+    },
+    {
+      "word": "كسكس",
+      "pack": "food",
+      "pics": ["sheaf-of-rice", "carrot", "bowl-with-spoon", "pot-of-food"],
+      "fact": "طبق يوم الجمعة في بلاد المغرب.",
+      "factEn": "Couscous. The Friday meal across North Africa."
+    },
+    {
+      "word": "طاجين",
+      "pack": "food",
+      "pics": ["tagine", "carrot", "fire", "olive"],
+      "fact": "اسم الطبق واسم القدر الفخاري معًا.",
+      "factEn": "Tagine. Both the dish and the clay pot it cooks in."
+    },
+    {
+      "word": "ملوخية",
+      "pack": "food",
+      "pics": ["leafy-green", "garlic", "rabbit", "pot-of-food"],
+      "fact": "في مصر تُطبخ مع الأرانب.",
+      "factEn": "Molokhia. A leafy green stew, cooked with rabbit in Egypt."
+    },
+    {
+      "word": "بقلاوة",
+      "pack": "food",
+      "pics": ["baklava", "honey-pot", "chestnut", "butter"],
+      "fact": "طبقات عجين رقيقة ومكسرات وقطر.",
+      "factEn": "Baklava. Thin pastry layers, nuts and syrup."
+    },
+    {
+      "word": "هلال",
+      "pack": "ramadan",
+      "pics": ["crescent-moon", "telescope", "night-with-stars", "star-and-crescent"],
+      "fact": "رؤيته تعلن بداية الشهر.",
+      "factEn": "Crescent. Sighting it marks the start of the month."
+    },
+    {
+      "word": "رمضان",
+      "pack": "ramadan",
+      "pics": ["crescent-moon", "mosque", "fanous", "dates"],
+      "fact": "الشهر التاسع في التقويم الهجري.",
+      "factEn": "Ramadan. The ninth month of the Islamic calendar."
+    },
+    {
+      "word": "فانوس",
+      "pack": "ramadan",
+      "pics": ["fanous", "candle", "night-with-stars", "light-bulb"],
+      "fact": "زينة رمضان التي اشتهرت من مصر.",
+      "factEn": "Lantern. The Ramadan decoration made famous in Egypt."
+    },
+    {
+      "word": "سحور",
+      "pack": "ramadan",
+      "pics": ["alarm-clock", "night-with-stars", "drum", "egg"],
+      "fact": "المسحراتي يوقظ الحارة بالطبلة.",
+      "factEn": "Suhoor. The meal before dawn, once announced by a drummer."
+    },
+    {
+      "word": "مدفع",
+      "pack": "ramadan",
+      "pics": ["cannon", "collision", "sunset", "fork-and-knife-with-plate"],
+      "fact": "مدفع الإفطار يعلن وقت المغرب.",
+      "factEn": "Cannon. In many cities it is fired at sunset to end the fast."
+    },
+    {
+      "word": "مسبحة",
+      "pack": "ramadan",
+      "pics": ["prayer-beads", "mosque", "palms-up-together", "crescent-moon"],
+      "fact": "عادة ٣٣ أو ٩٩ حبة.",
+      "factEn": "Prayer beads. Usually 33 or 99 on a string."
+    },
+    {
+      "word": "معمول",
+      "pack": "ramadan",
+      "pics": ["maamoul", "crescent-moon", "dates", "chestnut"],
+      "fact": "محشو بالتمر أو الجوز أو الفستق.",
+      "factEn": "Maamoul. Eid cookies filled with dates, walnuts or pistachios."
+    },
+    {
+      "word": "عيدية",
+      "pack": "ramadan",
+      "pics": ["dollar-banknote", "wrapped-gift", "smiling-face-with-hearts", "crescent-moon"],
+      "fact": "أجمل ما في العيد للصغار.",
+      "factEn": "Eidiya. The money children are given at Eid."
+    },
+    {
+      "word": "خروف",
+      "pack": "ramadan",
+      "pics": ["ewe", "cut-of-meat", "yarn", "crescent-moon"],
+      "fact": "أضحية عيد الأضحى.",
+      "factEn": "Sheep. The traditional sacrifice at Eid al-Adha."
+    },
+    {
+      "word": "جمل",
+      "pack": "desert",
+      "pics": ["camel", "dunes", "sailboat", "palm-tree"],
+      "fact": "لقبه سفينة الصحراء.",
+      "factEn": "Camel. Nicknamed the ship of the desert."
+    },
+    {
+      "word": "خيمة",
+      "pack": "desert",
+      "pics": ["tent", "dunes", "camel", "fire"],
+      "fact": "بيت الشعر عند البدو من شعر الماعز.",
+      "factEn": "Tent. Bedouin tents were woven from goat hair."
+    },
+    {
+      "word": "واحة",
+      "pack": "desert",
+      "pics": ["dunes", "droplet", "palm-tree", "tent"],
+      "fact": "سيوة في مصر والأحساء في السعودية من أشهرها.",
+      "factEn": "Oasis. Siwa in Egypt and Al-Ahsa in Saudi Arabia are famous ones."
+    },
+    {
+      "word": "نفط",
+      "pack": "desert",
+      "pics": ["oil-drum", "fuel-pump", "money-bag", "dunes"],
+      "fact": "بئر الخير في السعودية بدأ الإنتاج التجاري سنة ١٩٣٨.",
+      "factEn": "Oil. Saudi Arabia’s Prosperity Well struck it in 1938."
+    },
+    {
+      "word": "صقر",
+      "pack": "desert",
+      "pics": ["eagle", "eye", "rabbit", "dunes"],
+      "fact": "الصقارة على قائمة اليونسكو للتراث.",
+      "factEn": "Falcon. Falconry is on UNESCO’s heritage list."
+    },
+    {
+      "word": "دلة",
+      "pack": "desert",
+      "pics": ["dallah", "hot-beverage", "tent", "fire"],
+      "fact": "إبريق القهوة العربية ورمز الضيافة.",
+      "factEn": "Dallah. The Arabic coffee pot, a symbol of hospitality."
+    },
+    {
+      "word": "خنجر",
+      "pack": "desert",
+      "pics": ["dagger", "crossed-swords", "gem-stone", "shield"],
+      "fact": "موجود على علم سلطنة عمان.",
+      "factEn": "Dagger. One appears on the flag of Oman."
+    },
+    {
+      "word": "بخور",
+      "pack": "desert",
+      "pics": ["wood", "fire", "nose", "dashing-away"],
+      "fact": "اللبان العماني من ظفار مشهور من آلاف السنين.",
+      "factEn": "Incense. Oman’s frankincense has been traded for millennia."
+    },
+    {
+      "word": "حنة",
+      "pack": "desert",
+      "pics": ["henna-hand", "leafy-green", "ring", "bouquet"],
+      "fact": "ليلة الحنة قبل العرس.",
+      "factEn": "Henna. Brides have a henna night before the wedding."
+    },
+    {
+      "word": "لؤلؤ",
+      "pack": "desert",
+      "pics": ["oyster", "diving-mask", "sailboat", "water-wave"],
+      "fact": "الغوص بحثًا عن اللؤلؤ كان رزق الخليج قبل النفط.",
+      "factEn": "Pearls. Diving for them fed the Gulf before oil."
+    },
+    {
+      "word": "دبكة",
+      "pack": "desert",
+      "pics": ["drum", "mans-shoe", "musical-notes", "man-dancing"],
+      "fact": "رقصة الأعراس في بلاد الشام.",
+      "factEn": "Dabke. The line dance of Levantine weddings."
+    },
+    {
+      "word": "مكة",
+      "pack": "cities",
+      "pics": ["kaaba", "mosque", "airplane", "compass"],
+      "fact": "قبلة المسلمين من كل العالم.",
+      "factEn": "Mecca. Muslims around the world face it in prayer."
+    },
+    {
+      "word": "مصر",
+      "pack": "cities",
+      "pics": ["camel", "pyramids", "cat", "crocodile"],
+      "fact": "الهرم الأكبر آخر عجائب الدنيا القديمة الباقية.",
+      "factEn": "Egypt. Its Great Pyramid is the last ancient wonder standing."
+    },
+    {
+      "word": "دبي",
+      "pack": "cities",
+      "pics": ["office-building", "palm-tree", "shopping-bags", "dunes"],
+      "fact": "برج خليفة ارتفاعه ٨٢٨ متر.",
+      "factEn": "Dubai. The Burj Khalifa there is 828 metres tall."
+    },
+    {
+      "word": "قطر",
+      "pack": "cities",
+      "pics": ["soccer-ball", "trophy", "oyster", "fuel-pump"],
+      "fact": "استضافت أول مونديال في بلد عربي سنة ٢٠٢٢.",
+      "factEn": "Qatar. Hosted the first World Cup in an Arab country, in 2022."
+    },
+    {
+      "word": "القدس",
+      "pack": "cities",
+      "pics": ["mosque", "church", "synagogue", "olive"],
+      "fact": "مدينة مقدسة للديانات الثلاث.",
+      "factEn": "Jerusalem. A holy city to three religions."
+    },
+    {
+      "word": "بيروت",
+      "pack": "cities",
+      "pics": ["rock", "water-wave", "cityscape-at-dusk", "evergreen-tree"],
+      "fact": "صخرة الروشة أشهر معالمها.",
+      "factEn": "Beirut. The Raouche rock is its best-known landmark."
+    },
+    {
+      "word": "تونس",
+      "pack": "cities",
+      "pics": ["olive", "hot-pepper", "classical-building", "beach-with-umbrella"],
+      "fact": "بلد الهريسة ومسرح الجم الروماني.",
+      "factEn": "Tunisia. Home of harissa and the Roman arena at El Jem."
+    },
+    {
+      "word": "دمشق",
+      "pack": "cities",
+      "pics": ["jasmine", "rose", "dagger", "classical-building"],
+      "fact": "مدينة الياسمين والسيف الدمشقي.",
+      "factEn": "Damascus. The city of jasmine and Damascus steel."
+    },
+    {
+      "word": "بترا",
+      "pack": "cities",
+      "pics": ["rock", "camel", "rose", "classical-building"],
+      "fact": "المدينة الوردية التي نحتها الأنباط في الصخر.",
+      "factEn": "Petra. The rose city the Nabataeans carved from rock."
+    },
+    {
+      "word": "بغداد",
+      "pack": "cities",
+      "pics": ["books", "palm-tree", "mosque", "scroll"],
+      "fact": "كان فيها بيت الحكمة في العصر العباسي.",
+      "factEn": "Baghdad. Home of the House of Wisdom in the Abbasid age."
+    },
+    {
+      "word": "مراكش",
+      "pack": "cities",
+      "pics": ["snake", "tagine", "monkey", "teapot"],
+      "fact": "المدينة الحمراء وساحة جامع الفنا.",
+      "factEn": "Marrakesh. The red city, with its Jemaa el-Fnaa square."
+    },
+    {
+      "word": "راديو",
+      "pack": "retro",
+      "pics": ["radio", "musical-notes", "microphone", "newspaper"],
+      "fact": "إذاعة صوت العرب بدأت من القاهرة سنة ١٩٥٣.",
+      "factEn": "Radio. Cairo’s Voice of the Arabs went on air in 1953."
+    },
+    {
+      "word": "كاسيت",
+      "pack": "retro",
+      "pics": ["cassette", "headphone", "musical-notes", "pencil"],
+      "fact": "كنا نلفّ شريطه بقلم الرصاص.",
+      "factEn": "Cassette. We used to rewind the tape with a pencil."
+    },
+    {
+      "word": "أتاري",
+      "pack": "retro",
+      "pics": ["joystick", "television", "video-game", "alien-monster"],
+      "fact": "كثيرون يسمّون أي جهاز ألعاب أتاري.",
+      "factEn": "Atari. Many Arabs used the name for any games console."
+    },
+    {
+      "word": "بقالة",
+      "pack": "retro",
+      "pics": ["convenience-store", "candy", "coin", "soft-ice-cream"],
+      "fact": "في بلاد الشام دكان، وفي الخليج بقالة.",
+      "factEn": "Grocery shop. The Gulf word; in the Levant it is dukkan."
+    },
+    {
+      "word": "مسلسل",
+      "pack": "retro",
+      "pics": ["television", "clapper-board", "loudly-crying-face", "crescent-moon"],
+      "fact": "رمضان موسم المسلسلات العربية.",
+      "factEn": "TV series. Ramadan is the big season for them."
+    },
+    {
+      "word": "طرب",
+      "pack": "retro",
+      "pics": ["microphone", "oud", "musical-notes", "violin"],
+      "fact": "حفلات أم كلثوم كانت تمتد لساعات.",
+      "factEn": "Tarab. The rapture that music brings, as with Umm Kulthum."
+    },
+    {
+      "word": "شطرنج",
+      "pack": "retro",
+      "pics": ["chess-pawn", "horse", "crown", "castle"],
+      "fact": "كلمة checkmate أصلها شاه مات.",
+      "factEn": "Chess. “Checkmate” comes from shah mat."
+    },
+    {
+      "word": "سندباد",
+      "pack": "retro",
+      "pics": ["sailboat", "world-map", "eagle", "gem-stone"],
+      "fact": "سبع رحلات في حكايات ألف ليلة وليلة.",
+      "factEn": "Sinbad. The sailor of seven voyages in the 1001 Nights."
+    },
+    {
+      "word": "مصباح",
+      "pack": "retro",
+      "pics": ["diya-lamp", "light-bulb", "flashlight", "magic-wand"],
+      "fact": "مصباح علاء الدين والجني الذي بداخله.",
+      "factEn": "Lamp. Aladdin’s had a genie inside."
+    },
+    {
+      "word": "عين",
+      "pack": "double",
+      "pics": ["eye", "nazar-amulet", "droplet", "hamsa"],
+      "fact": "عين الإنسان، وعين الماء، وعين الحسود.",
+      "factEn": "Eye. Also a water spring, and the evil eye."
+    },
+    {
+      "word": "عقرب",
+      "pack": "double",
+      "pics": ["scorpion", "alarm-clock", "scorpio", "dunes"],
+      "fact": "يلدغ في الصحراء، ويدور في الساعة.",
+      "factEn": "Scorpion. Also the hand of a clock."
+    },
+    {
+      "word": "ورق",
+      "pack": "double",
+      "pics": ["joker", "fallen-leaf", "page-facing-up", "grapes"],
+      "fact": "ورق شجر، وورق كتابة، وورق لعب، وورق عنب.",
+      "factEn": "Paper. Also leaves, and playing cards."
+    },
+    {
+      "word": "حمام",
+      "pack": "double",
+      "pics": ["dove", "bathtub", "envelope", "soap"],
+      "fact": "حمام زاجل وحمّام السوق.",
+      "factEn": "Pigeons. With a doubled m, it means bathroom."
+    },
+    {
+      "word": "عود",
+      "pack": "double",
+      "pics": ["oud", "wood", "musical-notes", "nose"],
+      "fact": "آلة موسيقية، وخشب بخور.",
+      "factEn": "Oud, the lute. Also a stick, and fragrant agarwood."
+    },
+    {
+      "word": "طاولة",
+      "pack": "double",
+      "pics": ["backgammon", "chair", "game-die", "fork-and-knife-with-plate"],
+      "fact": "للأكل، ولعبة الزهر.",
+      "factEn": "Table. In the Levant, also backgammon."
+    },
+    {
+      "word": "بيت",
+      "pack": "double",
+      "pics": ["house", "scroll", "spider-web", "nest-with-eggs"],
+      "fact": "بيت السكن وبيت الشعر.",
+      "factEn": "House. Also a line of poetry."
+    },
+    {
+      "word": "شعر",
+      "pack": "double",
+      "pics": ["barber-pole", "scissors", "fountain-pen", "scroll"],
+      "fact": "شَعر الرأس وشِعر المتنبي.",
+      "factEn": "Hair. Change one vowel and it means poetry."
+    },
+    {
+      "word": "مغرب",
+      "pack": "double",
+      "pics": ["sunset", "mosque", "tagine", "world-map"],
+      "fact": "وقت الغروب واسم البلد.",
+      "factEn": "Sunset. Also the Arabic name of Morocco."
+    },
+    {
+      "word": "جبر",
+      "pack": "double",
+      "pics": ["bone", "abacus", "triangular-ruler", "input-numbers"],
+      "fact": "جبر العظم، وعلم الجبر الذي أسسه الخوارزمي.",
+      "factEn": "Algebra. The same word means setting a broken bone."
+    },
+    {
+      "word": "سن",
+      "pack": "double",
+      "pics": ["tooth", "birthday-cake", "hourglass-done", "toothbrush"],
+      "fact": "سن في الفم، وسن بمعنى العمر.",
+      "factEn": "Tooth. Also a person’s age."
+    },
+    {
+      "word": "أرزة",
+      "pack": "lebanon",
+      "pics": ["evergreen-tree", "snow-capped-mountain", "wood", "green-heart"],
+      "fact": "الشجرة في وسط العلم.",
+      "factEn": "Cedar. The tree on Lebanon’s flag."
+    },
+    {
+      "word": "ضيعة",
+      "pack": "lebanon",
+      "pics": ["house-with-garden", "rooster", "tractor", "houses"],
+      "fact": "القرية باللهجة اللبنانية.",
+      "factEn": "Village, in Lebanese Arabic."
+    },
+    {
+      "word": "تبولة",
+      "pack": "lebanon",
+      "pics": ["herb", "tomato", "lemon", "bowl-with-spoon"],
+      "fact": "البقدونس أكثر من البرغل.",
+      "factEn": "Tabbouleh. More parsley than bulgur."
+    },
+    {
+      "word": "عجقة",
+      "pack": "lebanon",
+      "pics": ["automobile", "vertical-traffic-light", "bus", "face-with-steam-from-nose"],
+      "fact": "زحمة السير باللهجة اللبنانية.",
+      "factEn": "Traffic jam or crowd, in Lebanese Arabic."
+    },
+    {
+      "word": "سرفيس",
+      "pack": "lebanon",
+      "pics": ["taxi", "coin", "round-pushpin", "busts-in-silhouette"],
+      "fact": "تاكسي تتشاركه مع غيرك.",
+      "factEn": "Service. A taxi you share with other riders."
+    },
+    {
+      "word": "مغارة",
+      "pack": "lebanon",
+      "pics": ["droplet", "bat", "flashlight", "rock"],
+      "fact": "مغارة جعيتا شمال بيروت.",
+      "factEn": "Cave. The Jeita Grotto is north of Beirut."
+    },
+    {
+      "word": "روشة",
+      "pack": "lebanon",
+      "pics": ["rock", "water-wave", "sunset", "camera"],
+      "fact": "صخرتان تقفان في بحر بيروت.",
+      "factEn": "Raouche. Two sea rocks standing off Beirut."
+    },
+    {
+      "word": "كزدورة",
+      "pack": "lebanon",
+      "pics": ["automobile", "national-park", "soft-ice-cream", "sunrise-over-mountains"],
+      "fact": "مشوار بلا هدف باللهجة اللبنانية.",
+      "factEn": "A drive or stroll with no destination, in Lebanese Arabic."
+    },
+    {
+      "word": "موتور",
+      "pack": "lebanon",
+      "pics": ["electric-plug", "fuel-pump", "money-with-wings", "light-bulb"],
+      "fact": "مولّد الحي وفاتورته.",
+      "factEn": "Generator. The neighbourhood one, with a monthly bill."
+    },
+    {
+      "word": "بعلبك",
+      "pack": "lebanon",
+      "pics": ["classical-building", "musical-notes", "sun", "camera-with-flash"],
+      "fact": "معابد رومانية ومهرجان صيفي.",
+      "factEn": "Baalbek. Roman temples and a summer festival."
+    }
+  ]
+}

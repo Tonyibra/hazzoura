@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حزّورة | Hazzoura</title>
+<meta name="description" content="أربع صور، كلمة عربية واحدة. Four pictures, one Arabic word.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #DCE6EE; color: #14213D; font: 400 17px/1.7 Rubik, system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  .sign { width: fit-content; margin: 0 auto 24px; padding: 5px; border-radius: 16px; background: #173FA0; }
+  .sign span { display: block; padding: 4px 32px 10px; border: 3px solid #fff; border-radius: 12px; color: #fff; font-size: 40px; font-weight: 800; line-height: 1.6; }
+  nav { display: flex; justify-content: center; gap: 8px; margin-bottom: 24px; }
+  nav button { min-height: 44px; padding: 8px 20px; border: 2px solid #173FA0; border-radius: 12px; background: #fff; color: #173FA0; font: 600 16px/1.5 Rubik, system-ui, sans-serif; cursor: pointer; }
+  nav button[aria-pressed="true"] { background: #173FA0; color: #fff; }
+  nav button:focus-visible, a:focus-visible { outline: 3px solid #0B7A4B; outline-offset: 2px; }
+  article { padding: 24px 28px 32px; border-radius: 16px; background: #fff; }
+  article + article { margin-top: 24px; }
+  article[hidden] { display: none; }
+  h1 { margin: 0; font-size: 28px; font-weight: 800; line-height: 1.5; }
+  h2 { margin: 32px 0 8px; font-size: 20px; font-weight: 600; line-height: 1.5; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-inline-start: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: #173FA0; overflow-wrap: anywhere; }
+  .date { color: #55647F; }
+  @media (max-width: 480px) { article { padding: 20px 18px 24px; } }
+  header { text-align: center; }
+  header img { display: block; width: 144px; height: 144px; margin: 0 auto 20px; border-radius: 34px; }
+  header h1 { font-size: 48px; }
+  header p { margin-bottom: 28px; color: #3C4A66; }
+  h2:first-child { margin-top: 0; }
+  .name { font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <h1 lang="ar" dir="rtl">حزّورة</h1>
+    <p><span lang="ar" dir="rtl">أربع صور، كلمة عربية واحدة</span><br><span lang="en">Four pictures, one Arabic word</span></p>
+  </header>
+
+  <article lang="ar" dir="rtl">
+    <h2>المساعدة</h2>
+    <p><span class="name">علقتَ في كلمة؟</span> اكشف حرفًا أو احذف الحروف الزائدة بالدنانير، أو شاهد إعلانًا قصيرًا لحرف مجاني، أو اسأل صديقًا.</p>
+    <p><span class="name">غيّرت هاتفك؟</span> افتح المتجر داخل اللعبة واستعد مشترياتك لتعود إزالة الإعلانات. الدنانير والتقدّم محفوظة على الهاتف نفسه.</p>
+    <p><span class="name">مشكلة أو اقتراح كلمة؟</span> راسلنا: <a href="mailto:lebessentials.ads@gmail.com" dir="ltr">lebessentials.ads@gmail.com</a></p>
+    <p><a href="privacy.html#ar">سياسة الخصوصية</a></p>
+  </article>
+
+  <article lang="en" dir="ltr">
+    <h2>Help</h2>
+    <p><span class="name">Stuck on a word?</span> Use coins to show a letter or clear the extra ones, watch a short ad for a free letter, or ask a friend.</p>
+    <p><span class="name">New phone?</span> Open the shop in the game and restore your purchases to bring back ad removal. Coins and progress stay on the phone itself.</p>
+    <p><span class="name">A problem, or a word to suggest?</span> Write to us: <a href="mailto:lebessentials.ads@gmail.com">lebessentials.ads@gmail.com</a></p>
+    <p><a href="privacy.html#en">Privacy policy</a></p>
+  </article>
+</main>
+</body>
+</html>
